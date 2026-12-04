@@ -30,10 +30,10 @@ Le point NovaBU reprend le logo WebP réellement servi par le projet, hébergé 
 
 ## Consultation du 4 décembre 2026 pour les portraits NovaLove
 
-Le dépôt et la présentation française de Modern Web Guidance ont été consultés. Nova femme présente le livre dès l’ouverture. Nova homme accompagne le texte dans « Une voix à part » et présente le livre dans « Un moment pour toi ».
+Le dépôt et la présentation française de Modern Web Guidance ont été consultés. Nova femme présente le livre dès l’ouverture. Nova homme présente le livre dans « Un moment pour toi ».
 
 - [HTML](https://developer.chrome.com/docs/modern-web-guidance/guides/html/html) guide l’utilisation de `srcset`, des dimensions explicites et d’un texte de remplacement court pour chaque portrait.
 - [Priorité des images](https://developer.chrome.com/docs/modern-web-guidance/guides/performance/optimize-image-priority?hl=fr) guide la priorité du portrait d’ouverture, candidat au LCP en Chrome aux largeurs intermédiaires. Les portraits plus bas se chargent à l’approche du défilement.
 - [Conception responsive](https://developer.chrome.com/docs/modern-web-guidance/guides/css/responsive-design) guide les tailles fluides et les grilles qui passent à une colonne. Le recadrage préserve la lecture avec ou sans le masque de fondu.
 
-Les six WebP dérivent des trois PNG fournis par Yann et conservent leur transparence. Les mises en page ont été contrôlées dans Chrome à 320, 390, 820, 1024 et 1440 px, avec émulation mobile et vérification des liens d’achat et d’extrait. Le contrôle `protected-atlas.mjs` compare la page à son empreinte historique après annulation des seuls changements autorisés.
+Les quatre WebP dérivent des deux PNG fournis par Yann et conservent leur transparence. Les mises en page ont été contrôlées dans Chrome à 320, 390, 820, 1024 et 1440 px, avec émulation mobile et vérification des liens d’achat et d’extrait. Le contrôle `protected-atlas.mjs` compare la page à son empreinte historique après annulation des seuls changements autorisés.

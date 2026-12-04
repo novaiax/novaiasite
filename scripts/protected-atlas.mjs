@@ -12,9 +12,9 @@ export function authorizedYannHTML(original){
   return original.replace(star,'').replace(link,'').replace('Admis au D2E','Programme D2E');
 }
 
-// NovaLove portraits requested by Yann on 4 December 2026.
+// NovaLove edits requested by Yann on 4 December 2026.
 // Reverting these exact edits must recover the historical NovaLove page byte for byte.
-const novaLovePortraitEdits = [
+const novaLoveEdits = [
   {
     before: `    <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap"
@@ -99,7 +99,75 @@ const novaLovePortraitEdits = [
 `,
   },
   {
-    before: `          <p>
+    before: `            part de là. De ces petits moments où une personne prend encore toute
+            la place, même quand elle n’est plus là.
+          </p>
+          <p class="ink">Et si tu en reprenais un peu pour toi ?</p>
+          <p class="book-identity">
+            <span class="novalove-name">NovaLove</span>, aussi écrit
+            <span class="novalove-name">Nova Love</span>, est un livre de
+            réflexion personnelle de Yann Wirtz, avec la voix de NovaIA. Son
+            titre complet : «
+            <span class="novalove-name">NOVA LOVE</span>
+            : Une rupture… ou ta renaissance. ». Édition française brochée de
+            120 pages, publiée le 3 juillet 2025.
+          </p>
+        </div>
+      </section>
+      <section class="inside-section" aria-labelledby="inside-title">
+        <div class="wrap section-space">
+`,
+    after: `            part de là. De ces petits moments où une personne prend encore toute
+            la place, même quand elle n’est plus là.
+          </p>
+          <p class="ink">Et si tu en reprenais un peu pour toi ?</p>
+          <p class="book-identity">
+            <span class="novalove-name">NovaLove</span> est un livre de
+            réflexion personnelle de Yann Wirtz, avec la voix de NovaIA.
+          </p>
+          <p class="book-identity">
+            Une voix d’un personnage fictif d’une IA, volontairement franche,
+            qui sert de miroir à nos histoires amoureuses. C’est le parti pris
+            du livre : poser un regard extérieur sur ce qu’on n’arrive plus à
+            voir quand on est au milieu de l’histoire.
+          </p>
+          <p class="book-identity">
+            Son ton peut bousculer. L’extrait est là pour te laisser le
+            découvrir et choisir s’il te correspond.
+          </p>
+        </div>
+      </section>
+      <section class="inside-section" aria-labelledby="inside-title">
+        <div class="wrap section-space">
+`,
+  },
+  {
+    before: `            <span><span class="novalove-name">NovaLove</span></span
+            ><span>Le prologue</span>
+          </div>
+        </div>
+      </section>
+      <section class="voice-section wrap" aria-labelledby="voice-title">
+        <div class="voice-label">
+          <p class="eyebrow">Un mot sur le livre</p>
+          <span
+            >Yann Wirtz<br /><span class="muted"
+              >Auteur de <span class="novalove-name">NovaLove</span></span
+            ></span
+          >
+        </div>
+        <div>
+          <h2 id="voice-title">
+            Une voix à part.<br />Un sujet très <em>humain.</em>
+          </h2>
+          <p>
+            <span class="novalove-name">NovaLove</span>
+            fait parler Nova, une voix d’IA volontairement franche, qui sert de
+            miroir à nos histoires amoureuses. C’est le parti pris du livre :
+            poser un regard extérieur sur ce qu’on n’arrive plus à voir quand on
+            est au milieu de l’histoire.
+          </p>
+          <p>
             Son ton peut bousculer. L’extrait est là pour te laisser le
             découvrir et choisir s’il te correspond.
           </p>
@@ -123,23 +191,9 @@ const novaLovePortraitEdits = [
           </div>
           <div class="order-copy">
 `,
-    after: `          <p>
-            Son ton peut bousculer. L’extrait est là pour te laisser le
-            découvrir et choisir s’il te correspond.
-          </p>
-        </div>
-        <div class="nova-portrait-stage">
-          <img
-            class="nova-portrait nova-portrait--voice"
-            src="/images/novalove/nova-homme-764.webp"
-            srcset="/images/novalove/nova-homme-420.webp 420w, /images/novalove/nova-homme-764.webp 764w"
-            sizes="(max-width: 390px) calc(66vw - 26px), (max-width: 760px) 232px, (max-width: 1100px) 31vw, 394px"
-            width="764"
-            height="1390"
-            alt="Nova sous sa forme masculine"
-            loading="lazy"
-            decoding="async"
-          />
+    after: `            <span><span class="novalove-name">NovaLove</span></span
+            ><span>Le prologue</span>
+          </div>
         </div>
       </section>
       <section
@@ -170,11 +224,11 @@ export function expectedProtectedHash(file,originalHash,root){
   if(file==='novalove.html'){
     const updated=fs.readFileSync(path.join(root,file),'utf8');
     let original=updated;
-    for(const {before,after} of novaLovePortraitEdits){
-      if(original.split(after).length!==2)throw Error('Missing or duplicated authorized NovaLove portrait markup.');
+    for(const {before,after} of novaLoveEdits){
+      if(original.split(after).length!==2)throw Error('Missing or duplicated authorized NovaLove edits.');
       original=original.replace(after,before);
     }
-    if(sha(original)!==originalHash)throw Error('NovaLove changed outside the authorized portrait additions.');
+    if(sha(original)!==originalHash)throw Error('NovaLove changed outside the authorized edits.');
     return sha(updated);
   }
   if(file!=='yann/index.html')return originalHash;

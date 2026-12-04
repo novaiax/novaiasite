@@ -41,9 +41,9 @@
       "name": "NovaLove",
       "category": "Écriture",
       "status": "Livre publié",
-      "description": "Un livre construit autour de Nova, de l’amour et de la rupture, puis mené jusqu’à l’épreuve papier et la publication.",
+      "description": "Un livre construit autour de NovaIA, de l’amour et de la rupture, puis mené jusqu’à l’épreuve papier et la publication.",
       "deck": "Avec NovaLove, j’ai appris à construire un livre : sa voix, ses chapitres, ses espaces d’écriture, sa couverture et sa version papier.",
-      "lead": "Donner une voix à Nova, puis en faire un livre.",
+      "lead": "Donner une voix à NovaIA, puis en faire un livre.",
       "art": "book",
       "external": {
         "url": "/novalove",
@@ -51,12 +51,12 @@
       },
       "sections": [
         {
-          "title": "La voix de Nova",
-          "text": "J’ai construit NovaLove autour d’une voix : Nova s’adresse directement au lecteur, lui pose des questions et le pousse à regarder ce qu’il vit. L’amour, la rupture et le fait de s’oublier pour quelqu’un traversent le livre.\n\nJ’ai travaillé avec l’IA sur cette voix et sur la façon de faire avancer les chapitres. Je voulais que Nova ait un ton reconnaissable, avec des passages qui font réfléchir et d’autres qui invitent à écrire."
+          "title": "La voix de NovaIA",
+          "text": "J’ai construit NovaLove autour d’une voix : NovaIA s’adresse directement au lecteur, lui pose des questions et le pousse à regarder ce qu’il vit. L’amour, la rupture et le fait de s’oublier pour quelqu’un traversent le livre.\n\nJ’ai travaillé avec l’IA sur cette voix et sur la façon de faire avancer les chapitres. Je voulais que NovaIA ait un ton reconnaissable, avec des passages qui font réfléchir et d’autres qui invitent à écrire."
         },
         {
           "title": "Laisser aussi une place au lecteur",
-          "text": "Les questions et les espaces d’écriture font partie du projet depuis ses premières versions. Je voulais que le lecteur puisse prendre le temps de répondre et mettre ses propres mots à côté du texte.\n\nLa construction du livre a donc demandé de travailler le rythme des chapitres, la place des questions et le lien entre la voix de Nova et celle du lecteur."
+          "text": "Les questions et les espaces d’écriture font partie du projet depuis ses premières versions. Je voulais que le lecteur puisse prendre le temps de répondre et mettre ses propres mots à côté du texte.\n\nLa construction du livre a donc demandé de travailler le rythme des chapitres, la place des questions et le lien entre la voix de NovaIA et celle du lecteur."
         },
         {
           "title": "Apprendre le livre en le fabriquant",
@@ -64,7 +64,7 @@
         },
         {
           "title": "Le faire découvrir",
-          "text": "J’ai publié mes premiers TikTok autour du livre en août 2025. J’ai essayé des diaporamas et des dialogues entre un humain et Nova, pour raconter certains thèmes dans un format court.\n\nNovaLove a ainsi ouvert plusieurs chantiers à la fois : l’écriture avec l’IA, la fabrication d’un livre et la façon de le présenter à des lecteurs. La page du livre permet de découvrir l’extrait et l’édition disponible."
+          "text": "J’ai publié mes premiers TikTok autour du livre en août 2025. J’ai essayé des diaporamas et des dialogues entre un humain et NovaIA, pour raconter certains thèmes dans un format court.\n\nNovaLove a ainsi ouvert plusieurs chantiers à la fois : l’écriture avec l’IA, la fabrication d’un livre et la façon de le présenter à des lecteurs. La page du livre permet de découvrir l’extrait et l’édition disponible."
         }
       ],
       "related": "novaprompter"

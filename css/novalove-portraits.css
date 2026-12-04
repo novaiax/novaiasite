@@ -35,56 +35,6 @@
   margin-block-start: 12px;
 }
 
-.voice-section {
-  grid-template-areas: "portrait copy";
-  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
-  align-items: center;
-  gap: clamp(32px, 6vw, 98px);
-  padding-block: 0;
-}
-
-.voice-section > div:nth-child(2) {
-  grid-area: copy;
-  padding-block: 55px;
-}
-
-.voice-section .voice-label {
-  grid-area: portrait;
-  align-self: start;
-  justify-self: start;
-  position: relative;
-  z-index: 1;
-  padding-block-start: clamp(24px, 4vw, 55px);
-}
-
-.nova-portrait-stage {
-  position: relative;
-  grid-area: portrait;
-  align-self: stretch;
-  min-height: clamp(365px, 42vw, 520px);
-  overflow: hidden;
-  isolation: isolate;
-  mask-image: linear-gradient(#000 83%, transparent);
-}
-
-.nova-portrait-stage::before {
-  content: "";
-  position: absolute;
-  inset-block-start: clamp(60px, 8vw, 109px);
-  inset-inline-end: 0;
-  width: min(79%, 405px);
-  aspect-ratio: 1;
-  border: 1px solid #ba8f802d;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at 52% 43%, #f6c6a066, #e6dce884 59%, transparent 72%);
-}
-
-.nova-portrait--voice {
-  inset-block-start: clamp(73px, 8vw, 107px);
-  inset-inline-end: 3%;
-  width: min(76%, 394px);
-}
-
 .order-card {
   background: radial-gradient(ellipse at 22% 44%, #6a454d, #392e3b 68%);
   grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
@@ -124,44 +74,6 @@
 
   .book-scene figcaption {
     margin-block-start: 10px;
-  }
-
-  .voice-section {
-    grid-template-areas:
-      "label"
-      "copy"
-      "portrait";
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-    padding-block: 35px 0;
-  }
-
-  .voice-section .voice-label {
-    grid-area: label;
-    justify-self: stretch;
-    padding-block-start: 0;
-  }
-
-  .voice-section > div:nth-child(2) {
-    padding-block: 0;
-  }
-
-  .nova-portrait-stage {
-    min-height: clamp(245px, 76vw, 345px);
-  }
-
-  .nova-portrait-stage::before {
-    inset-block-start: 12px;
-    inset-inline: 0;
-    width: min(77%, 310px);
-    margin-inline: auto;
-  }
-
-  .nova-portrait--voice {
-    inset-block-start: 8px;
-    inset-inline: 0;
-    width: min(66%, 232px);
-    margin-inline: auto;
   }
 
   .order-card {

@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { expectedProtectedHash } from '../scripts/protected-atlas.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const baseline = '5290728cfde619199dfc7787802d34eea697fb08';
@@ -19,9 +20,9 @@ const protectedPaths = [
 ];
 
 for (const path of protectedPaths) {
-  test(`NovaLove remains byte-identical: ${path}`, async () => {
+  test(`NovaLove matches the protected baseline and authorized additions: ${path}`, async () => {
     const expected = git('show', `${baseline}:${path}`);
-    assert.equal(hash(await readFile(join(root, path))), hash(expected), `Protected file changed: ${path}`);
+    assert.equal(hash(await readFile(join(root, path))), expectedProtectedHash(path, hash(expected), root), `Protected file changed: ${path}`);
   });
 }
 

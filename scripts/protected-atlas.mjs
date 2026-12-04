@@ -99,7 +99,23 @@ const novaLoveEdits = [
 `,
   },
   {
-    before: `            part de là. De ces petits moments où une personne prend encore toute
+    before: `        aria-labelledby="recognition-title"
+      >
+        <div>
+          <p class="eyebrow">Tu te reconnais ?</p>
+          <h2 id="recognition-title">
+            Parfois, le plus dur,<br />c’est <em>l’après.</em>
+          </h2>
+        </div>
+        <div class="recognition-copy">
+          <p>
+            Le téléphone que tu retournes, puis que tu vérifies. Les souvenirs
+            qui reviennent sans prévenir. Ce « ça va » que tu répètes sans trop
+            y croire.
+          </p>
+          <p>
+            <span class="novalove-name">NovaLove</span>
+            part de là. De ces petits moments où une personne prend encore toute
             la place, même quand elle n’est plus là.
           </p>
           <p class="ink">Et si tu en reprenais un peu pour toi ?</p>
@@ -117,23 +133,42 @@ const novaLoveEdits = [
       <section class="inside-section" aria-labelledby="inside-title">
         <div class="wrap section-space">
 `,
-    after: `            part de là. De ces petits moments où une personne prend encore toute
-            la place, même quand elle n’est plus là.
+    after: `        aria-labelledby="recognition-title"
+      >
+        <div>
+          <p class="eyebrow">Tu te reconnais ?</p>
+          <h2 id="recognition-title">
+            Et si un regard extérieur pouvait changer ta façon de voir l’amour ?
+          </h2>
+        </div>
+        <div class="recognition-copy">
+          <p>
+            <span class="novalove-name">NovaLove</span> est un livre de réflexion
+            personnelle écrit par Yann Wirtz, à travers la voix de NovaIA, un
+            personnage fictif incarnant une intelligence artificielle au regard
+            lucide et volontairement franc.
           </p>
-          <p class="ink">Et si tu en reprenais un peu pour toi ?</p>
-          <p class="book-identity">
-            <span class="novalove-name">NovaLove</span> est un livre de
-            réflexion personnelle de Yann Wirtz, avec la voix de NovaIA.
+          <p>
+            NovaIA ne te dit pas forcément ce que tu veux entendre, mais
+            t’invite à voir ce que tes émotions t’empêchent parfois de
+            comprendre.
           </p>
-          <p class="book-identity">
-            Une voix d’un personnage fictif d’une IA, volontairement franche,
-            qui sert de miroir à nos histoires amoureuses. C’est le parti pris
-            du livre : poser un regard extérieur sur ce qu’on n’arrive plus à
-            voir quand on est au milieu de l’histoire.
+          <p>
+            À travers les relations amoureuses, les ruptures, l’attachement et
+            les blessures émotionnelles, <span class="novalove-name">NovaLove</span>
+            questionne nos certitudes et nous confronte à nos propres histoires.
           </p>
-          <p class="book-identity">
-            Son ton peut bousculer. L’extrait est là pour te laisser le
-            découvrir et choisir s’il te correspond.
+          <p>
+            Son ton peut surprendre, bousculer et faire réfléchir. C’est
+            justement ce qui fait sa singularité.
+          </p>
+          <p class="ink">
+            <strong
+              ><a href="/extraitnovalove" data-cta="recognition_extrait"
+                >Découvre les premières pages.</a
+              >
+              Tu pourrais bien y reconnaître une partie de ton histoire.</strong
+            >
           </p>
         </div>
       </section>
